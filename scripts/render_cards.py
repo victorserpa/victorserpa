@@ -38,8 +38,8 @@ LED = ["#18201b", "#174a2c", "#1d7a44", "#28b862", "#3dff8f"]
 SETLIST = [
     {"slug": "smk", "name": "smk.", "what": "My product studio. Where the apps below are made.",
      "stack": "Next.js", "status": "live"},
-    {"slug": "right-of-way", "name": "Right of Way", "what": "Multiplayer game for iOS and Android, daily challenge.",
-     "stack": "React Native · Expo", "status": "soon"},
+    {"slug": "right-of-way", "name": "Right of Way", "what": "Arrow puzzle for iOS and Android: daily challenge, campaign and friend duels.",
+     "stack": "React Native · Expo", "status": "live"},
     {"slug": "lumeclip", "name": "LumeClip", "what": "Long videos in, short vertical clips with captions out.",
      "stack": "Next.js · FFmpeg", "status": "live"},
     {"slug": "notchwake", "name": "Notchwake", "what": "Mac notch island: music, agenda, timers and coding agents.",
