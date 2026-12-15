@@ -6,10 +6,11 @@
 <img src="./cards/setlist.svg" width="100%" alt="Setlist: what I'm working on" /><br>
 <a href="https://wearesmk.com"><img src="./cards/track-smk.svg" width="100%" alt="01 smk." /></a><br>
 <a href="https://playrightofway.com"><img src="./cards/track-right-of-way.svg" width="100%" alt="02 Right of Way" /></a><br>
-<a href="https://lumeclip.com"><img src="./cards/track-lumeclip.svg" width="100%" alt="03 LumeClip" /></a><br>
-<a href="https://notchwake.com"><img src="./cards/track-notchwake.svg" width="100%" alt="04 Notchwake" /></a><br>
-<a href="https://github.com/victorserpa/objection"><img src="./cards/track-objection.svg" width="100%" alt="05 objection" /></a><br>
-<a href="https://github.com/victorserpa/vjcraft"><img src="./cards/track-vjcraft.svg" width="100%" alt="06 vjcraft" /></a><br>
+<a href="https://simuladoarraisamador.com.br"><img src="./cards/track-arrais.svg" width="100%" alt="03 Simulado Arrais" /></a><br>
+<a href="https://lumeclip.com"><img src="./cards/track-lumeclip.svg" width="100%" alt="04 LumeClip" /></a><br>
+<a href="https://notchwake.com"><img src="./cards/track-notchwake.svg" width="100%" alt="05 Notchwake" /></a><br>
+<a href="https://github.com/victorserpa/objection"><img src="./cards/track-objection.svg" width="100%" alt="06 objection" /></a><br>
+<a href="https://github.com/victorserpa/vjcraft"><img src="./cards/track-vjcraft.svg" width="100%" alt="07 vjcraft" /></a><br>
 </div>
 
 <p align="center">

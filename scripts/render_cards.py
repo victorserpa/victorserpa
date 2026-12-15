@@ -40,6 +40,8 @@ SETLIST = [
      "stack": "Next.js", "status": "live"},
     {"slug": "right-of-way", "name": "Right of Way", "what": "Arrow puzzle for iOS and Android: daily challenge, campaign and friend duels.",
      "stack": "React Native · Expo", "status": "live"},
+    {"slug": "arrais", "name": "Simulado Arrais", "what": "Boat license exam prep for Brazil: 334 explained questions.",
+     "stack": "Next.js", "status": "live"},
     {"slug": "lumeclip", "name": "LumeClip", "what": "Long videos in, short vertical clips with captions out.",
      "stack": "Next.js · FFmpeg", "status": "live"},
     {"slug": "notchwake", "name": "Notchwake", "what": "Mac notch island: music, agenda, timers and coding agents.",
